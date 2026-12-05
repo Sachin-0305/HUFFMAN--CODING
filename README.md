@@ -26,7 +26,7 @@ print the characters and its huffmancode.
 ## Program:
 
 
-``` Python
+``` 
 
 input_string = "huffman coding" 
 frequency = {}
